@@ -1,32 +1,177 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Catálogo independente da Loja Zero Dois, com fontes e limitações explícitas.">
-<title>Loja Zero Dois — catálogo</title>
-<style>
-:root{color-scheme:dark;--bg:#11131b;--panel:#1d202a;--ink:#f5f3fb;--muted:#c2bfd0;--line:#373a49;--accent:#ffc2d6}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}.wrap{max-width:850px;margin:0 auto;padding:40px 20px}h1{font-size:clamp(2.4rem,9vw,4.4rem);line-height:1;margin:18px 0}h2{margin:0 0 10px}p{color:var(--muted)}a{color:#b9d9ff;overflow-wrap:anywhere}.tag{color:var(--accent)}.box,.app{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}.app h3{margin:0}.meta{display:grid;grid-template-columns:minmax(120px,180px) 1fr;gap:5px 12px;margin:12px 0}.meta dt{color:var(--muted)}.meta dd{margin:0;overflow-wrap:anywhere}.links a{margin-right:12px}.small{font-size:.92rem}.permission{overflow-wrap:anywhere}.screenshots{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.screenshots img{max-width:min(100%,220px);max-height:320px;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:#090a0f}footer{margin-top:28px;font-size:.92rem;color:var(--muted)}.download-button{display:inline-block;background:var(--accent);color:#11131b;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px}.download-button:hover{filter:brightness(1.08)}@media(max-width:540px){.meta{grid-template-columns:1fr;gap:0}.meta dd{margin-bottom:8px}}
-</style></head>
-<body><main class="wrap"><span class="tag">Catálogo independente</span><h1>Loja Zero Dois</h1>
-<p>Aplicativos e jogos Android com metadados, links para fontes e limites de verificação declarados.</p>
-<section class="box" aria-labelledby="launcher-title"><h2 id="launcher-title">Loja Zero Dois para Android — v1.2.0</h2><p><a class="download-button" href="./Loja-Zero-Dois.apk" download>Baixar APK da Loja Zero Dois v1.2.0</a></p><p class="small"><strong>Versão experimental:</strong> este APK foi compilado, mas ainda não foi testado em aparelho Android. A instalação, compatibilidade e funcionamento real não estão confirmados; o Android exibirá suas próprias etapas de confirmação.</p></section>
-<section class="box" aria-labelledby="apps-title"><h2 id="apps-title">Aplicativos e jogos</h2><div id="apps" aria-live="polite">Carregando catálogo…</div></section>
-<footer>Este projeto não é a Google Play nem afiliado ao Google ou aos projetos listados. Conferir tamanho e SHA-256 apenas confirma correspondência com este catálogo; não prova que um app é seguro ou confiável. A instalação depende da confirmação no Android. Ícones e capturas são solicitados diretamente a f-droid.org pelo navegador, sem enviar Referer e sem copiar arquivos para este site. <a href="README.md">Como o catálogo funciona</a> · <a href="catalog.json">Ver JSON</a>.</footer></main>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vitrine independente de jogos e aplicativos Android, com fontes e limites de verificação explícitos.">
+  <meta name="theme-color" content="#f4f6f8">
+  <title>Loja Zero Dois — jogos e aplicativos</title>
+  <style>
+    :root{color-scheme:light;--bg:#f4f6f8;--surface:#fff;--ink:#17212b;--muted:#596775;--line:#dce3e9;--brand:#175b83;--brand-dark:#10415f;--soft:#e8f1f6;--accent:#f0b94a;--radius:18px;--shadow:0 10px 30px rgba(23,33,43,.07)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--brand-dark);text-underline-offset:3px;overflow-wrap:anywhere}button,input,select{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d28a00;outline-offset:3px}.wrap{width:min(1120px,100% - 32px);margin:auto}.topbar{padding:14px 0}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:-.03em}.brand-mark{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--brand);color:white;font-size:1.1rem}.hero{position:relative;overflow:hidden;margin:12px auto 24px;padding:clamp(24px,5vw,52px);border-radius:26px;background:linear-gradient(120deg,#e6f0f6,#f9fbfc 70%);border:1px solid #d6e4ec}.hero:after{content:"";position:absolute;width:240px;height:240px;right:-75px;top:-85px;border-radius:50%;background:rgba(23,91,131,.08);pointer-events:none}.eyebrow{margin:0 0 8px;color:var(--brand-dark);font-size:.82rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}.hero h1{max-width:720px;margin:0;font-size:clamp(2rem,7vw,3.7rem);line-height:1.05;letter-spacing:-.055em}.hero-copy{max-width:620px;margin:15px 0 0;color:#435462;font-size:1.05rem}.hero-note{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:8px 12px;border:1px solid #d3e1e9;border-radius:999px;background:rgba(255,255,255,.72);color:#314b5c;font-size:.88rem}.launcher{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:0 auto 32px;padding:18px 20px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}.launcher h2{margin:0;font-size:1.05rem}.launcher p{margin:4px 0 0;color:var(--muted);font-size:.91rem}.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:0;border-radius:12px;background:var(--brand);color:white;text-decoration:none;font-weight:750;transition:background .15s,transform .15s}.button:hover{background:var(--brand-dark);transform:translateY(-1px)}.button.secondary{background:var(--soft);color:var(--brand-dark)}.button.secondary:hover{background:#d9e8f0}.catalog-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 16px}.catalog-head h2{margin:0;font-size:clamp(1.5rem,4vw,2rem);letter-spacing:-.035em}.catalog-head p{margin:3px 0 0;color:var(--muted)}.controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,220px);gap:10px;margin:0 0 12px}.control{width:100%;height:48px;padding:0 14px;border:1px solid #cbd6de;border-radius:12px;background:white;color:var(--ink)}.results-line{display:flex;justify-content:space-between;gap:10px;margin:0 0 14px;color:var(--muted);font-size:.9rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.app{min-width:0;padding:17px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:0 4px 16px rgba(23,33,43,.04)}.app-top{display:flex;gap:13px;align-items:center;min-width:0}.icon,.icon-fallback{flex:0 0 58px;width:58px;height:58px;border-radius:16px;object-fit:cover;background:#e8edf1}.icon-fallback{display:grid;place-items:center;color:var(--brand-dark);font-size:1.35rem;font-weight:850}.app-title{min-width:0}.app h3{margin:0;font-size:1.05rem;line-height:1.3;overflow-wrap:anywhere}.app-category{margin:5px 0 0;color:var(--muted);font-size:.84rem}.app-desc{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:4.5em;margin:14px 0;color:#465460;font-size:.94rem}.version{display:inline-block;margin:0 0 12px;padding:3px 8px;border-radius:999px;background:#f0f3f5;color:#40515d;font-size:.82rem}.app-actions{display:flex;flex-wrap:wrap;gap:8px}.app-actions .button{min-height:40px;padding:8px 12px;font-size:.9rem}.more{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.more summary{color:var(--brand-dark);font-weight:700;cursor:pointer}.more-body{padding-top:12px}.more-body p{margin:0 0 10px;color:#45535e}.meta{display:grid;grid-template-columns:minmax(110px,145px) minmax(0,1fr);gap:4px 10px;margin:12px 0;font-size:.87rem}.meta dt{color:var(--muted)}.meta dd{margin:0;overflow-wrap:anywhere}.links{display:flex;flex-wrap:wrap;gap:8px 14px;margin:10px 0}.screenshots{display:flex;gap:9px;overflow-x:auto;padding:4px 2px 10px}.screenshots img{flex:0 0 auto;max-width:min(68vw,220px);max-height:300px;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:#edf0f2}.notice{margin:18px 0;padding:13px 15px;border:1px solid #d9e2e8;border-radius:14px;background:#fff;color:#465560;font-size:.88rem}.empty,.status{padding:26px;text-align:center;border:1px dashed #b9c8d1;border-radius:var(--radius);color:var(--muted);background:rgba(255,255,255,.65)}.load-wrap{text-align:center;margin:20px 0 36px}.load-wrap .button{min-width:190px}.load-wrap p{margin:8px 0 0;color:var(--muted);font-size:.88rem}footer{margin:30px auto 0;padding:22px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}footer p{margin:0 0 9px}.experimental{color:#644600}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:680px){.wrap{width:min(100% - 24px,1120px)}.hero{margin-top:8px;border-radius:20px}.launcher{align-items:flex-start}.launcher .button{width:100%}.catalog-head{display:block}.controls{grid-template-columns:1fr}.grid{grid-template-columns:1fr;gap:11px}.app{padding:15px}.app-desc{min-height:0;-webkit-line-clamp:4}.results-line{font-size:.84rem}.meta{grid-template-columns:1fr;gap:0}.meta dd{margin-bottom:7px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar"><a class="brand" href="#inicio" aria-label="Loja Zero Dois, início"><span class="brand-mark" aria-hidden="true">02</span><span>Loja Zero Dois</span></a></header>
+  <main id="inicio" class="wrap">
+    <section class="hero" aria-labelledby="page-title"><p class="eyebrow">Catálogo independente</p><h1 id="page-title">Jogos e apps, com informação às claras.</h1><p class="hero-copy">Explore títulos Android, confira versões, fontes e detalhes disponíveis. A presença no catálogo não é uma certificação de segurança.</p><span class="hero-note"><span aria-hidden="true">●</span> Catálogo em atualização</span></section>
+    <section class="launcher" aria-labelledby="launcher-title"><div><h2 id="launcher-title">Loja Zero Dois para Android — v1.3.0</h2><p class="experimental"><strong>Experimental:</strong> compilado, mas ainda não testado em aparelho Android. Compatibilidade e funcionamento real não estão confirmados.</p></div><a class="button" href="./Loja-Zero-Dois.apk" download>Baixar APK da loja</a></section>
+    <section aria-labelledby="apps-title"><div class="catalog-head"><div><h2 id="apps-title">Explore o catálogo</h2><p>Pesquise pelo nome ou filtre por categoria.</p></div></div>
+      <div class="controls"><label><span class="sr-only">Buscar jogos e aplicativos</span><input class="control" id="search" type="search" placeholder="Buscar jogos e aplicativos…" autocomplete="off"></label><label><span class="sr-only">Filtrar por categoria</span><select class="control" id="category"><option value="">Todas as categorias</option></select></label></div>
+      <p class="results-line"><span id="result-count" aria-live="polite">Carregando catálogo…</span><span>Exibição em páginas para manter a navegação leve.</span></p>
+      <div id="apps" class="grid" aria-busy="true"><p class="status">Carregando catálogo…</p></div>
+      <div class="load-wrap" id="load-wrap" hidden><button id="load-more" class="button secondary" type="button">Carregar mais</button><p id="page-count"></p></div>
+      <div id="catalog-status" class="sr-only" aria-live="polite"></div>
+    </section>
+    <aside class="notice"><strong>Privacidade das imagens:</strong> ícones e capturas disponíveis são carregados diretamente de <code>f-droid.org</code> pelo navegador, sem cabeçalho Referer. O site não copia essas imagens; o provedor externo pode receber a solicitação de rede e dados técnicos usuais da conexão. Imagens de outros domínios não são exibidas.</aside>
+  </main>
+  <footer class="wrap"><p>Este projeto é independente: não é a Google Play nem afiliado ao Google, ao F-Droid ou aos projetos listados. Desenvolvedores, fontes e dados são apresentados conforme o catálogo, sem validação independente automática.</p><p>Conferir tamanho e SHA-256 confirma apenas correspondência com os dados publicados, não que um aplicativo seja seguro ou confiável. Downloads e instalação são feitos por sua conta; o Android pode exibir etapas de confirmação.</p><p><a href="README.md">Como o catálogo funciona</a> · <a href="catalog.json">Ver JSON</a></p></footer>
 <script>
-const el=document.querySelector('#apps');
-function safeUrl(raw){try{const u=new URL(raw);return u.protocol==='https:'?u.href:null}catch{return null}}
-function imageUrl(raw){const href=safeUrl(raw);if(!href)return null;return new URL(href).hostname==='f-droid.org'?href:null}
-function addText(parent,tag,text){const e=document.createElement(tag);e.textContent=text||'Não informado';parent.append(e);return e}
-function field(dl,label,value){if(value===null||value===undefined||value===''||(Array.isArray(value)&&!value.length))return;addText(dl,'dt',label);const dd=document.createElement('dd');dd.textContent=Array.isArray(value)?value.join(', '):String(value);dl.append(dd)}
-function link(parent,label,url){const href=safeUrl(url);if(!href)return;const a=document.createElement('a');a.href=href;a.textContent=label;a.target='_blank';a.rel='noopener noreferrer';parent.append(a)}
-fetch('./catalog.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{
- if(data.schema!==1||!Array.isArray(data.apps))throw Error('Formato inválido');
- if(!data.apps.length){el.textContent='Ainda não há aplicativos ou jogos publicados.';return}
- el.replaceChildren(...data.apps.map(app=>{const card=document.createElement('article');card.className='app';addText(card,'h3',app.name||'Sem título');addText(card,'p',app.description||'');
- const dl=document.createElement('dl');dl.className='meta';field(dl,'Versão',app.version);field(dl,'Categoria',app.category);field(dl,'Desenvolvedor/publicador',app.developer);field(dl,'Pacote Android',app.package_name);field(dl,'Licença',app.license);field(dl,'Android mínimo',app.minimum_android);field(dl,'Tamanho (bytes)',app.size_bytes);field(dl,'SHA-256',app.sha256);field(dl,'Permissões declaradas',app.declared_permissions);card.append(dl);
- const links=document.createElement('p');links.className='links small';link(links,'Baixar APK',app.apk_url);link(links,'Projeto/site',app.website_url);link(links,'Código-fonte',app.source_code_url||app.source_url);link(links,'F-Droid',app.fdroid_url);link(links,'Licença',app.license_url);(app.metadata_sources||[]).forEach((url,i)=>link(links,'Fonte '+(i+1),url));if(links.childElementCount)card.append(links);
- const icon=imageUrl(app.icon_url);if(icon){const img=document.createElement('img');img.src=icon;img.alt='Ícone de '+(app.name||'aplicativo');img.width=64;img.height=64;img.loading='lazy';img.referrerPolicy='no-referrer';card.prepend(img)}
- const gallery=document.createElement('div');gallery.className='screenshots';(Array.isArray(app.screenshots)?app.screenshots.slice(0,3):[]).forEach((raw,i)=>{const src=imageUrl(raw);if(!src)return;const img=document.createElement('img');img.src=src;img.alt='Captura '+(i+1)+' de '+(app.name||'aplicativo')+' (F-Droid)';img.loading='lazy';img.referrerPolicy='no-referrer';gallery.append(img)});if(gallery.childElementCount)card.append(gallery);
- return card}));
-}).catch(()=>{el.textContent='Não foi possível carregar o catálogo agora.'});
-</script></body></html>
+(() => {
+  'use strict';
+  const PAGE_SIZE = 24;
+  const IMAGE_HOSTS = new Set(['f-droid.org']);
+  const appsEl = document.querySelector('#apps');
+  const searchEl = document.querySelector('#search');
+  const categoryEl = document.querySelector('#category');
+  const countEl = document.querySelector('#result-count');
+  const loadWrap = document.querySelector('#load-wrap');
+  const loadButton = document.querySelector('#load-more');
+  const pageCount = document.querySelector('#page-count');
+  const liveStatus = document.querySelector('#catalog-status');
+  let allApps = [];
+  let filteredApps = [];
+  let renderedCount = 0;
+
+  function safeUrl(raw) {
+    if (typeof raw !== 'string' || !raw.trim()) return null;
+    try { const url = new URL(raw); return url.protocol === 'https:' ? url.href : null; }
+    catch { return null; }
+  }
+  function safeImageUrl(raw) {
+    const href = safeUrl(raw);
+    if (!href) return null;
+    const url = new URL(href);
+    return IMAGE_HOSTS.has(url.hostname.toLowerCase()) ? href : null;
+  }
+  function text(parent, tag, value, className) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    node.textContent = value === null || value === undefined || value === '' ? 'Não informado' : String(value);
+    parent.append(node);
+    return node;
+  }
+  function addField(dl, label, value) {
+    if (value === null || value === undefined || value === '' || (Array.isArray(value) && !value.length)) return;
+    text(dl, 'dt', label);
+    const dd = document.createElement('dd');
+    dd.textContent = Array.isArray(value) ? value.map(String).join(', ') : String(value);
+    dl.append(dd);
+  }
+  function addLink(parent, label, rawUrl) {
+    const href = safeUrl(rawUrl);
+    if (!href) return;
+    const a = document.createElement('a');
+    a.href = href; a.textContent = label; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    parent.append(a);
+  }
+  function makeImage(src, alt, className) {
+    const img = document.createElement('img');
+    img.src = src; img.alt = alt; img.loading = 'lazy'; img.decoding = 'async';
+    img.referrerPolicy = 'no-referrer';
+    if (className) img.className = className;
+    img.addEventListener('error', () => img.remove(), { once: true });
+    return img;
+  }
+  function makeCard(app) {
+    const card = document.createElement('article');
+    card.className = 'app';
+    const top = document.createElement('div'); top.className = 'app-top';
+    const iconUrl = safeImageUrl(app.icon_url);
+    if (iconUrl) top.append(makeImage(iconUrl, 'Ícone de ' + (app.name || 'aplicativo'), 'icon'));
+    else { const fallback = document.createElement('span'); fallback.className = 'icon-fallback'; fallback.setAttribute('aria-hidden', 'true'); fallback.textContent = String(app.name || '?').trim().charAt(0).toLocaleUpperCase('pt-BR') || '?'; top.append(fallback); }
+    const titleBox = document.createElement('div'); titleBox.className = 'app-title';
+    text(titleBox, 'h3', app.name || 'Sem título');
+    text(titleBox, 'p', app.category || 'Categoria não informada', 'app-category');
+    top.append(titleBox); card.append(top);
+    text(card, 'p', app.description || 'Sem descrição informada no catálogo.', 'app-desc');
+    const version = document.createElement('span'); version.className = 'version'; version.textContent = 'Versão ' + (app.version || 'não informada'); card.append(version);
+    const actions = document.createElement('div'); actions.className = 'app-actions';
+    addLink(actions, 'Baixar APK', app.apk_url);
+    const download = actions.querySelector('a');
+    if (download) download.className = 'button';
+    const detailsToggle = document.createElement('a'); detailsToggle.href = '#details-' + encodeURIComponent(String(app.id || app.package_name || app.name || 'app')).replace(/%/g, '-');
+    detailsToggle.className = 'button secondary'; detailsToggle.textContent = 'Detalhes';
+    actions.append(detailsToggle); card.append(actions);
+    const details = document.createElement('details'); details.className = 'more';
+    const summary = document.createElement('summary'); summary.id = detailsToggle.hash.slice(1); summary.textContent = 'Detalhes e fontes'; details.append(summary);
+    detailsToggle.href = '#' + summary.id;
+    const body = document.createElement('div'); body.className = 'more-body';
+    text(body, 'p', app.description || 'Sem descrição informada no catálogo.');
+    const dl = document.createElement('dl'); dl.className = 'meta';
+    addField(dl, 'Versão', app.version); addField(dl, 'Categoria', app.category); addField(dl, 'Desenvolvedor/publicador', app.developer); addField(dl, 'Pacote Android', app.package_name); addField(dl, 'Licença', app.license); addField(dl, 'Android mínimo', app.minimum_android); addField(dl, 'Tamanho (bytes)', app.size_bytes); addField(dl, 'SHA-256', app.sha256); addField(dl, 'Permissões declaradas', app.declared_permissions);
+    body.append(dl);
+    const links = document.createElement('div'); links.className = 'links';
+    addLink(links, 'Projeto/site', app.website_url); addLink(links, 'Código-fonte', app.source_code_url || app.source_url); addLink(links, 'F-Droid', app.fdroid_url); addLink(links, 'Licença', app.license_url);
+    (Array.isArray(app.metadata_sources) ? app.metadata_sources : []).forEach((url, index) => addLink(links, 'Fonte ' + (index + 1), url));
+    if (links.childElementCount) body.append(links);
+    const screenshotUrls = Array.isArray(app.screenshots) ? app.screenshots.slice(0, 3).map(safeImageUrl).filter(Boolean) : [];
+    if (screenshotUrls.length) {
+      const gallery = document.createElement('div'); gallery.className = 'screenshots'; gallery.setAttribute('aria-label', 'Capturas de tela');
+      screenshotUrls.forEach((url, index) => gallery.append(makeImage(url, 'Captura ' + (index + 1) + ' de ' + (app.name || 'aplicativo') + ', imagem hospedada no F-Droid')));
+      body.append(gallery);
+    }
+    details.append(body); card.append(details);
+    detailsToggle.addEventListener('click', event => { event.preventDefault(); details.open = !details.open; if (details.open) summary.focus(); });
+    return card;
+  }
+  function updatePageLabel() {
+    pageCount.textContent = renderedCount < filteredApps.length ? 'Mostrando ' + renderedCount + ' de ' + filteredApps.length + ' resultados.' : (filteredApps.length ? 'Todos os ' + filteredApps.length + ' resultados estão exibidos.' : '');
+    loadWrap.hidden = renderedCount >= filteredApps.length;
+    countEl.textContent = filteredApps.length + (filteredApps.length === 1 ? ' item encontrado' : ' itens encontrados');
+  }
+  function appendNextPage() {
+    const next = filteredApps.slice(renderedCount, renderedCount + PAGE_SIZE);
+    const fragment = document.createDocumentFragment();
+    next.forEach(app => fragment.append(makeCard(app)));
+    appsEl.append(fragment); renderedCount += next.length; updatePageLabel();
+  }
+  function applyFilters() {
+    const query = searchEl.value.trim().toLocaleLowerCase('pt-BR');
+    const category = categoryEl.value;
+    filteredApps = allApps.filter(app => {
+      if (category === '__games__' && !/(^|[^a-z])(game|games|jogo|jogos)([^a-z]|$)/i.test(String(app.category || ''))) return false;
+      if (category && category !== '__games__' && String(app.category || '') !== category) return false;
+      if (!query) return true;
+      return [app.name, app.description, app.category, app.developer, app.package_name].some(value => String(value || '').toLocaleLowerCase('pt-BR').includes(query));
+    });
+    renderedCount = 0; appsEl.replaceChildren();
+    if (!filteredApps.length) {
+      const empty = document.createElement('p'); empty.className = 'empty'; empty.textContent = 'Nenhum item corresponde à busca e aos filtros.'; appsEl.append(empty);
+    } else appendNextPage();
+    updatePageLabel(); liveStatus.textContent = filteredApps.length + ' resultados.';
+  }
+  function populateCategories() {
+    const categories = [...new Set(allApps.map(app => app.category).filter(value => typeof value === 'string' && value.trim()))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    const gameOption = document.createElement('option'); gameOption.value = '__games__'; gameOption.textContent = 'Todos os jogos'; categoryEl.append(gameOption);
+    categories.forEach(category => { const option = document.createElement('option'); option.value = category; option.textContent = category; categoryEl.append(option); });
+  }
+  searchEl.addEventListener('input', applyFilters);
+  categoryEl.addEventListener('change', applyFilters);
+  loadButton.addEventListener('click', appendNextPage);
+  fetch('./catalog-v2.json').then(response => { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }).then(data => {
+    if (!data || data.schema !== 1 || !Array.isArray(data.apps)) throw new Error('Formato inválido');
+    allApps = data.apps.filter(app => app && typeof app === 'object');
+    appsEl.setAttribute('aria-busy', 'false');
+    if (!allApps.length) { appsEl.className = ''; appsEl.textContent = 'Ainda não há aplicativos ou jogos publicados.'; countEl.textContent = 'Catálogo vazio'; return; }
+    populateCategories(); applyFilters();
+  }).catch(() => {
+    appsEl.setAttribute('aria-busy', 'false'); appsEl.className = ''; appsEl.textContent = 'Não foi possível carregar o catálogo agora. Tente novamente mais tarde.';
+    countEl.textContent = 'Catálogo indisponível'; liveStatus.textContent = 'Não foi possível carregar o catálogo.';
+  });
+})();
+</script>
+</body>
+</html>
